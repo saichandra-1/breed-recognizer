@@ -1,5 +1,5 @@
 {
-  "name": "myapp",
+  "name": "buffalo-breed-identifier",
   "version": "1.0.0",
   "main": "expo-router/entry",
   "scripts": {
@@ -11,11 +11,21 @@
   },
   "dependencies": {
     "expo": "^54.0.1",
-    "expo-router": "~6.0.0",
+    "expo-image-picker": "^17.0.8",
+    "expo-router": "~6.0.5",
     "react": "19.1.0",
     "react-dom": "19.1.0",
     "react-native": "0.81.4",
-    "react-native-web": "^0.21.0"
+    "react-native-safe-area-context": "^5.6.1",
+    "react-native-screens": "^4.16.0",
+    "react-native-web": "^0.21.0",
+    "expo-camera": "~16.0.5",
+    "expo-media-library": "~17.0.3"
   },
-  "private": true
+  "private": true,
+  "devDependencies": {
+    "@types/react": "^19.1.13",
+    "@types/react-native": "^0.72.8",
+    "typescript": "^5.9.2"
+  }
 }
